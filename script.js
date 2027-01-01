@@ -43,3 +43,19 @@ function highlightTab() {
 
 window.addEventListener("hashchange", highlightTab);
 highlightTab();
+
+// 4. Day and night mode
+const toggle = document.querySelector("#theme-toggle");
+
+function setTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  toggle.textContent = theme === "light" ? "🌙 Night mode" : "☀️ Day mode";
+  localStorage.setItem("theme", theme);
+}
+
+toggle.addEventListener("click", () => {
+  const current = document.documentElement.dataset.theme;
+  setTheme(current === "light" ? "dark" : "light");
+});
+
+setTheme(localStorage.getItem("theme") || "dark");

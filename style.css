@@ -68,3 +68,20 @@ article p { color: var(--muted); }
   .profile img { width: 180px; }
 }
 
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --border: #d0d7de;
+  --text: #1f2328;
+  --muted: #59636e;
+  --link: #0969da;
+}
+
+#theme-toggle {
+  margin-top: 12px;
+  padding: 8px 14px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+}

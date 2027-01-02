@@ -59,3 +59,7 @@ toggle.addEventListener("click", () => {
 });
 
 setTheme(localStorage.getItem("theme") || "dark");
+
+// counter
+<script data-goatcounter="https://subhashkumar.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
